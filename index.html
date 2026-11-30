@@ -944,6 +944,14 @@
       </div>
       <div class="artifact-grid">
         <article class="artifact-card">
+          <span class="artifact-tag">Assignment 1 &middot; Industry Engagement</span>
+          <h3>Industry Talk &amp; Visit Reports</h3>
+          <p>
+            Key takeaways from <strong>Industry Talk 1: Creative Thinking</strong> by Dr. Zahari Othman (3 Nov 2026), connecting 
+            <strong>Mathematical Thinking</strong> (Devlin, 2012) and <strong>Scientific Thinking</strong> (Popper, 2002) to real-world data engineering problem solving.
+          </p>
+        </article>
+        <article class="artifact-card">
           <span class="artifact-tag">Group Video Assignment &middot; Airbnb Case Study</span>
           <h3>Data Engineering Lifecycle Video</h3>
           <p>
@@ -971,14 +979,6 @@
               YouTube &nearr;
             </a>
           </div>
-        </article>
-        <article class="artifact-card">
-          <span class="artifact-tag">Industry Engagement</span>
-          <h3>Industry Talk &amp; Visit Reports</h3>
-          <p>
-            Key takeaways from <strong>Industry Talk 1: Creative Thinking</strong> by Dr. Zahari Othman (3 Nov 2026), connecting 
-            <strong>Mathematical Thinking</strong> (Devlin, 2012) and <strong>Scientific Thinking</strong> (Popper, 2002) to real-world data engineering problem solving.
-          </p>
         </article>
       </div>
     </section>
@@ -1169,159 +1169,4 @@
         <li>Devlin, K. (2012). <em>Introduction to Mathematical Thinking</em>. Keith Devlin.</li>
         <li>Popper, K. (2002). <em>The Logic of Scientific Discovery</em> (2nd ed.). Routledge.</li>
         <li>Othman, Z. (2026, November 3). <em>Industry Talk 1: Creative Thinking</em> [Guest Lecture]. SCST1133 Data Engineering Ecosystem, Universiti Teknologi Malaysia (UTM).</li>
-        <li><strong>Video Assignment Artifact:</strong> Group S02-G5 (Zamri, A. E., Lu, S. L., Abdul Rahman, M. D. H. K., &amp; Jamalludin, A. I.). (2026). <em>Data Engineering Lifecycle: Airbnb Case Study</em> [Video]. YouTube. <a href="https://www.youtube.com/watch?v=a5gLy59xHC8" target="_blank" rel="noopener">https://www.youtube.com/watch?v=a5gLy59xHC8</a></li>
-        <li><strong>Tools &amp; AI Assistance:</strong> GitHub Pages (HTML5/CSS3/JS) for interactive e-portfolio hosting and Google Gemini for structuring the separated activity logs and generating responsive markup.</li>
-      </ul>
-    </section>
-  </main>
-
-  <button type="button" class="back-to-top" id="back-to-top" aria-label="Scroll back to top">&uarr; Top</button>
-
-  <footer class="site-footer">
-    <div class="container">
-      <p>&copy; 2026 Lu Shi Le &middot; SCST1133 Data Engineering Ecosystem &middot; Universiti Teknologi Malaysia</p>
-    </div>
-  </footer>
-
-  <script>
-    // 1. Copy Student ID to Clipboard
-    const copyIdBtn = document.getElementById('copy-id-btn');
-    if (copyIdBtn) {
-      copyIdBtn.addEventListener('click', () => {
-        navigator.clipboard.writeText('A26CS0444').then(() => {
-          copyIdBtn.textContent = '✓ Copied: A26CS0444';
-          copyIdBtn.classList.add('copied');
-          setTimeout(() => {
-            copyIdBtn.textContent = 'ID: A26CS0444 (Click to copy)';
-            copyIdBtn.classList.remove('copied');
-          }, 2000);
-        });
-      });
-    }
-
-    // 2. Interactive Core Focus Pills
-    const focusBtns = document.querySelectorAll('.focus-btn');
-    const focusDetailBox = document.getElementById('focus-detail-box');
-    focusBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        focusBtns.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        focusDetailBox.textContent = btn.getAttribute('data-detail');
-      });
-    });
-
-    // 3. Expandable Learning Journey Cards
-    const journeyItems = document.querySelectorAll('.journey-item');
-    journeyItems.forEach(item => {
-      const toggleCard = () => {
-        const isOpen = item.classList.toggle('open');
-        item.setAttribute('aria-expanded', isOpen);
-        item.querySelector('.expand-icon').textContent = isOpen ? '−' : '+';
-      };
-      item.addEventListener('click', toggleCard);
-      item.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          toggleCard();
-        }
-      });
-    });
-
-    // 4. YouTube Video Timestamp Jump Buttons
-    const videoIframe = document.getElementById('lifecycle-video');
-    const timestampBtns = document.querySelectorAll('.timestamp-btn');
-    timestampBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        const startSeconds = btn.getAttribute('data-start');
-        timestampBtns.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        videoIframe.src = `https://www.youtube.com/embed/a5gLy59xHC8?start=${startSeconds}&autoplay=1`;
-      });
-    });
-
-    // 5. Activity Log Filter Tabs & Live Search
-    const filterTabs = document.querySelectorAll('.filter-tab');
-    const logSubblocks = document.querySelectorAll('.log-subblock');
-    const logSearch = document.getElementById('log-search');
-    const emptyMsg = document.getElementById('empty-search-msg');
-    let currentFilter = 'all';
-
-    function filterActivityLogs() {
-      const query = logSearch.value.trim().toLowerCase();
-      let totalVisibleRows = 0;
-
-      logSubblocks.forEach(block => {
-        const category = block.getAttribute('data-category');
-        const categoryMatches = currentFilter === 'all' || currentFilter === category;
-
-        if (!categoryMatches) {
-          block.style.display = 'none';
-          return;
-        }
-
-        const rows = block.querySelectorAll('tbody tr');
-        let blockVisibleRows = 0;
-
-        rows.forEach(row => {
-          const text = row.textContent.toLowerCase();
-          const matchesQuery = !query || text.includes(query);
-          row.style.display = matchesQuery ? '' : 'none';
-          if (matchesQuery) {
-            blockVisibleRows++;
-            totalVisibleRows++;
-          }
-        });
-
-        block.style.display = blockVisibleRows > 0 ? 'block' : 'none';
-      });
-
-      emptyMsg.style.display = totalVisibleRows === 0 ? 'block' : 'none';
-    }
-
-    filterTabs.forEach(tab => {
-      tab.addEventListener('click', () => {
-        filterTabs.forEach(t => t.classList.remove('active'));
-        tab.classList.add('active');
-        currentFilter = tab.getAttribute('data-filter');
-        filterActivityLogs();
-      });
-    });
-
-    logSearch.addEventListener('input', filterActivityLogs);
-
-    // 6. Scroll Progress Bar, Active Nav Link & Back-to-Top Button
-    const scrollProgress = document.getElementById('scroll-progress');
-    const backToTop = document.getElementById('back-to-top');
-    const navLinks = document.querySelectorAll('#main-nav a');
-    const sections = document.querySelectorAll('main section[id]');
-
-    window.addEventListener('scroll', () => {
-      const scrollTop = window.scrollY;
-      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-      const scrollPercent = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
-      scrollProgress.style.width = `${scrollPercent}%`;
-
-      if (scrollTop > 350) {
-        backToTop.classList.add('visible');
-      } else {
-        backToTop.classList.remove('visible');
-      }
-
-      let currentSectionId = '';
-      sections.forEach(sec => {
-        if (scrollTop >= sec.offsetTop - 130) {
-          currentSectionId = sec.getAttribute('id');
-        }
-      });
-
-      navLinks.forEach(link => {
-        link.classList.toggle('active', link.getAttribute('href') === `#${currentSectionId}`);
-      });
-    });
-
-    backToTop.addEventListener('click', () => {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
-  </script>
-</body>
-</html>
+        <li><strong>Video Assignment Artifact:</strong> Group S02-G5 (Zamri, A. E., Lu, S. L., Abdul Rahman, M. D. H. K., &amp; Jamalludin, A. I.). (2026). <em>Data Engineering Lifecycle: Airbnb Case Study</em> [Video].
