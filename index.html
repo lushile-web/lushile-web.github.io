@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
   <header class="site-header">
@@ -100,14 +100,29 @@
       </div>
       <div class="artifact-grid">
         <article class="artifact-card">
-          <span class="artifact-tag">Coursework Artifact</span>
+          <span class="artifact-tag">Group Video Assignment &middot; Airbnb Case Study</span>
           <h3>Data Engineering Lifecycle Video</h3>
-          <p>Visualizing raw data ingestion, transformation pipelines, storage layers, and architectural decisions.</p>
+          <p>
+            Collaborative group video examining the end-to-end data engineering lifecycle through Airbnb's data infrastructure. 
+            Researched, scripted, and narrated <strong>Scene 3: Storage (1:20–1:56)</strong> and <strong>Scene 4: Ingestion (1:56–2:31)</strong>.
+          </p>
+          <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 8px; margin: 14px 0; border: 1px solid var(--border); background: #000;">
+            <iframe
+              src="https://www.youtube.com/embed/a5gLy59xHC8"
+              title="SCST1133 Data Engineering Lifecycle Video – Airbnb Case Study"
+              style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <a href="https://www.youtube.com/watch?v=a5gLy59xHC8" target="_blank" rel="noopener" class="btn btn-primary" style="font-size: 0.82rem; padding: 8px 14px;">
+            Watch on YouTube &nearr;
+          </a>
         </article>
         <article class="artifact-card">
           <span class="artifact-tag">Industry Engagement</span>
           <h3>Industry Talk &amp; Visit Reports</h3>
-          <p>Key takeaways, professional observations, and connections to real-world data engineering practices.</p>
+          <p>Key takeaways from Industry Talk 1 (Creative Thinking by Dr. Zahari Othman), exploring Mathematical and Scientific Thinking in computing.</p>
         </article>
       </div>
     </section>
@@ -117,7 +132,7 @@
       <div class="section-header">
         <div>
           <h2>Individual Activity Log</h2>
-          <p class="section-subtitle">Assignment 1 – Industry Talk 1: Creative Thinking</p>
+          <p class="section-subtitle">Assignment 1 (Industry Talk 1) &amp; Data Engineering Lifecycle Video</p>
         </div>
         <div class="log-meta">
           <span class="pill pill-mono">Lu Shi Le (A26CS0444)</span>
@@ -182,16 +197,23 @@
             <tr>
               <td class="col-no">7</td>
               <td class="col-date"><span class="date-badge">28 Nov 2026</span></td>
-              <td>Coded and styled artifact reflections and course learning summary, then pushed updates</td>
-              <td>HTML/CSS, GitHub, SCST1133 CLO guidelines</td>
-              <td>Published formatted reflections and summary on <code>lushile-web.github.io</code></td>
+              <td>Researched Airbnb case study references on Data Storage and Data Ingestion for the Data Engineering Lifecycle group video</td>
+              <td>Airbnb Engineering &amp; Data Science (2021), <em>How Airbnb built "Wall" to prevent data bugs</em>; Airbnb Engineering &amp; Data Science (2022), <em>Upgrading Data Warehouse Infrastructure at Airbnb</em>; Reis &amp; Housley (2022)</td>
+              <td>Compiled technical notes and citations for Scene 3 (Storage) and Scene 4 (Ingestion)</td>
             </tr>
             <tr>
               <td class="col-no">8</td>
+              <td class="col-date"><span class="date-badge">29 Nov 2026</span></td>
+              <td>Drafted narration script, planned on-screen visual descriptions, and recorded audio for Scene 3 (1:20–1:56) and Scene 4 (1:56–2:31)</td>
+              <td>Group S02-G5 storyboard script and Airbnb Engineering case study notes</td>
+              <td>Completed Storage and Ingestion segments for the group video assignment</td>
+            </tr>
+            <tr>
+              <td class="col-no">9</td>
               <td class="col-date"><span class="date-badge">30 Nov 2026</span></td>
-              <td>Structured individual activity log, integrated HTML table into e-portfolio, added references, and verified formatting</td>
-              <td>Dr. Aryati's WhatsApp briefing; Google Gemini AI (prompt: organize individual activity log from group log and integrate HTML table &amp; sources into GitHub Pages); GitHub Pages live preview</td>
-              <td>Finalized individual e-portfolio, activity log, and reference list</td>
+              <td>Integrated individual activity log table, embedded YouTube video assignment, tailored artifact reflections, and added full references to e-portfolio</td>
+              <td>Dr. Aryati's WhatsApp briefing; Google Gemini AI (prompt: structure individual activity log, embed video assignment, and update HTML/CSS on GitHub Pages); GitHub Pages live preview</td>
+              <td>Finalized SCST1133 e-portfolio on <code>lushile-web.github.io</code></td>
             </tr>
           </tbody>
         </table>
@@ -203,26 +225,26 @@
       <div class="section-header">
         <div>
           <h2>Reflection on Artifacts</h2>
-          <p class="section-subtitle">Data Engineering Lifecycle Video Reflection</p>
+          <p class="section-subtitle">Data Engineering Lifecycle Video – Airbnb Case Study (Storage &amp; Ingestion)</p>
         </div>
       </div>
 
       <div class="reflection-grid">
         <div class="reflection-box">
           <h4>What I Learned</h4>
-          <p>How end-to-end data flows operate from source acquisition to analytical consumption.</p>
+          <p>How enterprise platforms like Airbnb manage data warehouse storage infrastructure upgrades and enforce automated data quality checks (such as Airbnb's "Wall" framework) during ingestion.</p>
         </div>
         <div class="reflection-box">
           <h4>Challenge &amp; Decision</h4>
-          <p>Clearly illustrating complex pipeline stages within a concise presentation format.</p>
+          <p>Distilling technical data warehouse storage and ingestion concepts into clear, engaging narration and visual cues within strict 35-second scene limits (Scene 3: 1:20–1:56 and Scene 4: 1:56–2:31).</p>
         </div>
         <div class="reflection-box">
           <h4>CLO Connection</h4>
-          <p>Aligns with <em>CLO2 (Construct)</em> by demonstrating understanding of the data engineering lifecycle.</p>
+          <p>Aligns with <em>CLO2 (Construct)</em> by demonstrating how storage and ingestion components connect within the end-to-end data engineering lifecycle.</p>
         </div>
         <div class="reflection-box">
           <h4>Future Improvement</h4>
-          <p>Incorporate more detailed architectural diagrams showing data validation checks.</p>
+          <p>Include visual architecture flowcharts comparing batch versus streaming ingestion trade-offs during storage transitions.</p>
         </div>
       </div>
     </section>
@@ -243,13 +265,17 @@
       <div class="section-header">
         <div>
           <h2>Sources and Acknowledgements</h2>
-          <p class="section-subtitle">Academic references and digital tools used in building this e-portfolio</p>
+          <p class="section-subtitle">Academic references, coursework artifacts, and digital tools used in building this e-portfolio</p>
         </div>
       </div>
       <ul class="sources-list">
+        <li>Airbnb Engineering &amp; Data Science. (2021). <em>How Airbnb built "Wall" to prevent data bugs</em>. Medium. <a href="https://medium.com/airbnb-engineering/how-airbnb-built-wall-to-prevent-data-bugs-ad1b081d6e8f" target="_blank" rel="noopener">https://medium.com/airbnb-engineering/how-airbnb-built-wall-to-prevent-data-bugs-ad1b081d6e8f</a></li>
+        <li>Airbnb Engineering &amp; Data Science. (2022). <em>Upgrading Data Warehouse Infrastructure at Airbnb</em>. Medium. <a href="https://medium.com/airbnb-engineering/upgrading-data-warehouse-infrastructure-at-airbnb-a4e18f09b6d5" target="_blank" rel="noopener">https://medium.com/airbnb-engineering/upgrading-data-warehouse-infrastructure-at-airbnb-a4e18f09b6d5</a></li>
+        <li>Reis, J., &amp; Housley, M. (2022). <em>Fundamentals of data engineering: Plan and build robust data systems</em>. O'Reilly Media.</li>
         <li>Devlin, K. (2012). <em>Introduction to Mathematical Thinking</em>. Keith Devlin.</li>
         <li>Popper, K. (2002). <em>The Logic of Scientific Discovery</em> (2nd ed.). Routledge.</li>
         <li>Othman, Z. (2026, November 3). <em>Industry Talk 1: Creative Thinking</em> [Guest Lecture]. SCST1133 Data Engineering Ecosystem, Universiti Teknologi Malaysia (UTM).</li>
+        <li><strong>Video Assignment Artifact:</strong> Group S02-G5 (Zamri, A. E., Lu, S. L., Abdul Rahman, M. D. H. K., &amp; Jamalludin, A. I.). (2026). <em>Data Engineering Lifecycle: Airbnb Case Study</em> [Video]. YouTube. <a href="https://www.youtube.com/watch?v=a5gLy59xHC8" target="_blank" rel="noopener">https://www.youtube.com/watch?v=a5gLy59xHC8</a></li>
         <li><strong>Tools &amp; AI Assistance:</strong> GitHub Pages (HTML5/CSS3) for e-portfolio hosting and Google Gemini for structuring the individual activity log and generating responsive HTML/CSS markup.</li>
       </ul>
     </section>
